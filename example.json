@@ -1,0 +1,57 @@
+{
+    "coins": [{
+        "name": "Bitcoin",
+        "slug": "Bitcoin",
+        "symbol": "BTC",
+        "holding": "0.25403076"
+    },
+    {
+        "name": "Ethereum",
+        "slug": "ethereum",
+        "symbol": "ETH",
+        "holding": "3.4206392"
+    },
+    {
+        "name": "Ripple",
+        "slug": "xrp",
+        "symbol": "XRP",
+        "holding": "1033.914009"
+    },
+    {
+        "name": "Litecoin",
+        "slug": "litecoin",
+        "symbol": "LTC",
+        "holding": "0.0"
+    },
+    {
+        "name": "Dogecoin",
+        "slug": "dogecoin",
+        "symbol": "DOGE",
+        "holding": "0.0"        
+    },
+    {
+        "name": "Polkadot",
+        "slug": "polkadot-new",
+        "symbol": "DOT",
+        "holding": "0"
+    },
+    {
+        "name": "Solana",
+        "slug": "solana",
+        "symbol": "SOL",
+        "holding": "1.33168330"
+    },
+    {
+        "name": "Bitcoin Cash",
+        "slug": "bitcoin-cash",
+        "symbol": "BCH",
+        "holding": "0.0"
+    },
+    {
+        "name": "Bitcoin Gold",
+        "slug": "bitcoin-gold",
+        "symbol": "BTG",
+        "holding": "0.49876773"        
+    }
+]
+}
